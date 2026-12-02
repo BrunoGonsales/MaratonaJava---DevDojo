@@ -87,6 +87,8 @@
     "Application.ProdutoTest02.executor": "Run",
     "Application.ProdutoTest03.executor": "Run",
     "Application.ProfessorTest01.executor": "Run",
+    "Application.RuntimeExceptionTest02.executor": "Run",
+    "Application.StackOverflowTest01.executor": "Run",
     "Application.TabuadaTest01.executor": "Run",
     "Application.br.com.moraessite.maratonajava.estudando.Kenum.test.ClienteTest01.executor": "Run",
     "Application.br.com.moraessite.maratonajava.estudando.Npolimorfismo.test.ProdutoTest01.executor": "Run",
@@ -96,6 +98,7 @@
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager": "true",
     "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "deletionFromPopupRequiresConfirmation": "false",
     "git-widget-placeholder": "main",
     "last_opened_file_path": "E:/Arquivos/Documentos/Dev/Estudo/Cursos/Maratona_Java/07-Conhecendo_a_IDE",
@@ -110,20 +113,20 @@
 }]]></component>
   <component name="RecentsManager">
     <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="br.com.moraessite.maratonajava.javacore.Oexception.exception.test" />
       <recent name="br.com.moraessite.maratonajava.javacore.Npolimorfismo.servico" />
       <recent name="br.com.moraessite.maratonajava.javacore.Fmodificadorestatico.domain" />
       <recent name="br.com.moraessite.maratonajava.javacore.Dconstrutores.test" />
       <recent name="br.com.moraessite.maratonajava.javacore.Dconstrutores.dominio" />
-      <recent name="br.com.moraessite.maratonajava.introducao" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.ProdutoTest03">
-    <configuration name="DataLoaderTest01" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="br.com.moraessite.maratonajava.javacore.Minterfaces.test.DataLoaderTest01" />
+  <component name="RunManager" selected="Application.RuntimeExceptionTest02">
+    <configuration name="ExceptionTest01" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="br.com.moraessite.maratonajava.javacore.Oexception.exception.test.ExceptionTest01" />
       <module name="07-Conhecendo_a_IDE" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="br.com.moraessite.maratonajava.javacore.Minterfaces.test.*" />
+          <option name="PATTERN" value="br.com.moraessite.maratonajava.javacore.Oexception.runtime.test.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -133,19 +136,6 @@
     </configuration>
     <configuration name="ProdutoTest01" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="br.com.moraessite.maratonajava.javacore.Npolimorfismo.test.ProdutoTest01" />
-      <module name="07-Conhecendo_a_IDE" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="br.com.moraessite.maratonajava.javacore.Npolimorfismo.test.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="ProdutoTest02" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="br.com.moraessite.maratonajava.javacore.Npolimorfismo.test.ProdutoTest02" />
       <module name="07-Conhecendo_a_IDE" />
       <extension name="coverage">
         <pattern>
@@ -170,12 +160,25 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="br.com.moraessite.maratonajava.estudando.Npolimorfismo.test.ProdutoTest01" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="br.com.moraessite.maratonajava.estudando.Npolimorfismo.test.ProdutoTest01" />
+    <configuration name="RuntimeExceptionTest02" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="br.com.moraessite.maratonajava.javacore.Oexception.runtime.test.RuntimeExceptionTest02" />
       <module name="07-Conhecendo_a_IDE" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="br.com.moraessite.maratonajava.estudando.Npolimorfismo.test.*" />
+          <option name="PATTERN" value="br.com.moraessite.maratonajava.javacore.Oexception.runtime.test.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="StackOverflowTest01" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="br.com.moraessite.maratonajava.javacore.Oexception.test.StackOverflowTest01" />
+      <module name="07-Conhecendo_a_IDE" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="br.com.moraessite.maratonajava.javacore.Oexception.test.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -185,19 +188,18 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.RuntimeExceptionTest02" />
+        <item itemvalue="Application.StackOverflowTest01" />
         <item itemvalue="Application.ProdutoTest03" />
         <item itemvalue="Application.ProdutoTest01" />
-        <item itemvalue="Application.ProdutoTest02" />
-        <item itemvalue="Application.br.com.moraessite.maratonajava.estudando.Npolimorfismo.test.ProdutoTest01" />
-        <item itemvalue="Application.DataLoaderTest01" />
       </list>
     </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-9823dce3aa75-fbdcb00ec9e3-intellij.indexing.shared.core-IU-251.29188.72" />
-        <option value="bundled-js-predefined-d6986cc7102b-09060db00ec0-JavaScript-IU-251.29188.72" />
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.353" />
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-IU-263.7307.353" />
       </set>
     </attachedChunks>
   </component>
@@ -238,7 +240,14 @@
       <workItem from="1793106770446" duration="7671000" />
       <workItem from="1793124608678" duration="4399000" />
       <workItem from="1793189842307" duration="7110000" />
-      <workItem from="1793205612780" duration="2581000" />
+      <workItem from="1793205612780" duration="5835000" />
+      <workItem from="1793323653023" duration="1094000" />
+      <workItem from="1793382212581" duration="522000" />
+      <workItem from="1793382790639" duration="1619000" />
+      <workItem from="1794869476066" duration="406000" />
+      <workItem from="1795047190647" duration="2514000" />
+      <workItem from="1795474323058" duration="2450000" />
+      <workItem from="1796244317812" duration="509000" />
     </task>
     <servers />
   </component>
