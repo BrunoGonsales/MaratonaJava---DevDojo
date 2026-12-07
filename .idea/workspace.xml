@@ -5,8 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="f8d38a17-2b3a-43c1-a0e9-1dc01f76377c" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/maratona-java/src/br/com/moraessite/maratonajava/javacore/Oexception/exception/test/ExceptionTest02.java" beforeDir="false" afterPath="$PROJECT_DIR$/maratona-java/src/br/com/moraessite/maratonajava/javacore/Oexception/exception/test/ExceptionTest02.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/maratona-java/src/br/com/moraessite/maratonajava/javacore/Oexception/runtime/test/RuntimeExceptionTest04.java" beforeDir="false" afterPath="$PROJECT_DIR$/maratona-java/src/br/com/moraessite/maratonajava/javacore/Oexception/runtime/test/RuntimeExceptionTest04.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -32,60 +31,60 @@
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000000291558495" />
-      <entry key="S2" value="1.027548295119551" />
-      <entry key="S5" value="1.5448075767888583" />
-      <entry key="S10" value="2.835450376768965" />
-      <entry key="S30" value="5.766201012689173" />
-      <entry key="S60" value="7.489999351080542" />
-      <entry key="M2" value="9.934027349297125" />
-      <entry key="M5" value="15.985785700791048" />
-      <entry key="M10" value="27.231050770315743" />
-      <entry key="M15" value="37.49784437543504" />
-      <entry key="M30" value="56.73886491460968" />
-      <entry key="H1" value="72.26336405255228" />
-      <entry key="H2" value="82.2118809061349" />
-      <entry key="H4" value="87.8551197561128" />
-      <entry key="D1" value="92.93908753652794" />
-      <entry key="W1" value="93.84751438729934" />
+      <entry key="MS500" value="1.0002891924806938" />
+      <entry key="S2" value="1.163790828641538" />
+      <entry key="S5" value="1.6996521879748605" />
+      <entry key="S10" value="2.173891088156139" />
+      <entry key="S30" value="2.96118055836083" />
+      <entry key="S60" value="5.437979734393969" />
+      <entry key="M2" value="14.829249326940719" />
+      <entry key="M5" value="37.90889023431907" />
+      <entry key="M10" value="59.975860854967756" />
+      <entry key="M15" value="75.03779275009643" />
+      <entry key="M30" value="101.08899350562952" />
+      <entry key="H1" value="121.7746377762874" />
+      <entry key="H2" value="135.09404256271958" />
+      <entry key="H4" value="142.69001151863944" />
+      <entry key="D1" value="149.56225907601342" />
+      <entry key="W1" value="150.79327341326228" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="7.413374877671001E-26" />
-      <entry key="MS500" value="9.418965201519303E-6" />
-      <entry key="S2" value="0.0553988561996792" />
-      <entry key="S5" value="0.3143404893502677" />
-      <entry key="S10" value="0.5607249822502018" />
-      <entry key="S30" value="0.8716464798823312" />
-      <entry key="S60" value="1.245789970294907" />
-      <entry key="M2" value="2.0614007088986965" />
-      <entry key="M5" value="3.742747581230037" />
-      <entry key="M10" value="5.340648057066294" />
-      <entry key="M15" value="6.305561438983102" />
-      <entry key="M30" value="7.740321785565562" />
-      <entry key="H1" value="8.734954194312204" />
-      <entry key="H2" value="9.32843907725169" />
-      <entry key="H4" value="9.653708067229992" />
-      <entry key="D1" value="9.940755768289826" />
-      <entry key="W1" value="9.991498159015016" />
+      <entry key="MS100" value="3.666354234511971E-23" />
+      <entry key="MS500" value="3.2572184388426496E-5" />
+      <entry key="S2" value="0.07554604293868769" />
+      <entry key="S5" value="0.3558646741998863" />
+      <entry key="S10" value="0.5969391156453983" />
+      <entry key="S30" value="0.9331764072971027" />
+      <entry key="S60" value="1.4789352910332045" />
+      <entry key="M2" value="2.804279155453531" />
+      <entry key="M5" value="5.8026960504471425" />
+      <entry key="M10" value="8.54501914806478" />
+      <entry key="M15" value="10.120763330383433" />
+      <entry key="M30" value="12.412463025883257" />
+      <entry key="H1" value="13.989743402465557" />
+      <entry key="H2" value="14.931570404464434" />
+      <entry key="H4" value="15.448617904579965" />
+      <entry key="D1" value="15.90559423422149" />
+      <entry key="W1" value="15.98645032478089" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="5.4527852132950115E-14" />
-      <entry key="MS500" value="0.0022251903623320213" />
-      <entry key="S2" value="0.2638650541007257" />
-      <entry key="S5" value="1.2823481701079658" />
-      <entry key="S10" value="2.997047709637104" />
-      <entry key="S30" value="6.450945601806974" />
-      <entry key="S60" value="8.62105096572363" />
-      <entry key="M2" value="11.912200051445549" />
-      <entry key="M5" value="19.67050303582619" />
-      <entry key="M10" value="32.52965313072409" />
-      <entry key="M15" value="43.76971575411935" />
-      <entry key="M30" value="64.45794148243428" />
-      <entry key="H1" value="80.9861263391365" />
-      <entry key="H2" value="91.53375000783181" />
-      <entry key="H4" value="97.50541220896457" />
-      <entry key="D1" value="102.87925476108632" />
-      <entry key="W1" value="103.83892798109268" />
+      <entry key="MS100" value="0.004425327676936712" />
+      <entry key="MS500" value="0.33833164039922026" />
+      <entry key="S2" value="0.9390772903168694" />
+      <entry key="S5" value="1.8126641696127899" />
+      <entry key="S10" value="2.5889131454468486" />
+      <entry key="S30" value="3.802537727482662" />
+      <entry key="S60" value="6.842354925434944" />
+      <entry key="M2" value="17.55806341507578" />
+      <entry key="M5" value="43.642970949126436" />
+      <entry key="M10" value="68.46695879664732" />
+      <entry key="M15" value="85.11444818879959" />
+      <entry key="M30" value="113.47310790376662" />
+      <entry key="H1" value="135.74794443417628" />
+      <entry key="H2" value="150.01670469280376" />
+      <entry key="H4" value="158.13398397290987" />
+      <entry key="D1" value="165.46705071547584" />
+      <entry key="W1" value="166.77960836270822" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -99,81 +98,81 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.AnimeTest01.executor": "Run",
-    "Application.AnimeTeste01.executor": "Run",
-    "Application.AssociacaoTest.executor": "Run",
-    "Application.AssosiacaoTest01.executor": "Run",
-    "Application.AtletaTest01.executor": "Run",
-    "Application.Aula05EstruturasCondicionais.executor": "Run",
-    "Application.Aula05EstruturasCondicionaisPt02.executor": "Run",
-    "Application.Aula05EstruturasCondicionaisPt03.executor": "Run",
-    "Application.Aula05EstruturasCondicionaisPt04Ex.executor": "Run",
-    "Application.Aula05EstruturasCondicionaisPt05.executor": "Run",
-    "Application.Aula05EstruturasCondicionaisPt06.executor": "Run",
-    "Application.Aula06EstruturasDeRepeticaoPt01.executor": "Run",
-    "Application.Aula06EstruturasDeRepeticaoPt02.executor": "Run",
-    "Application.Aula06EstruturasDeRepeticaoPt03.executor": "Run",
-    "Application.Aula06EstruturasDeRepeticaoPt04.executor": "Run",
-    "Application.Aula06EstruturasDeRepeticaoPt05.executor": "Run",
-    "Application.Aula07ArraysPt01.executor": "Run",
-    "Application.Aula07ArraysPt02.executor": "Run",
-    "Application.Aula07ArraysPt03.executor": "Run",
-    "Application.Aula08ArraysMultidimensionaisPt01.executor": "Run",
-    "Application.Aula08ArraysMultidimensionaisPt01Estudano.executor": "Run",
-    "Application.Aula08ArraysMultidimensionaisPt02.executor": "Run",
-    "Application.CalculadoraTest.executor": "Run",
-    "Application.CalculadoraTest03.executor": "Run",
-    "Application.CalculadoraTest04.executor": "Run",
-    "Application.CalculadoraTest05.executor": "Run",
-    "Application.CarroTest01.executor": "Run",
-    "Application.ClienteTest01.executor": "Run",
-    "Application.DataLoaderTest01.executor": "Run",
-    "Application.EscolaTest01.executor": "Run",
-    "Application.EstudanteTest01.executor": "Run",
-    "Application.EstudanteTest02.executor": "Run",
-    "Application.EstutanteTest02.executor": "Run",
-    "Application.FuncionarioTest01.executor": "Run",
-    "Application.HerancaTest02.executor": "Run",
-    "Application.HernacaTest01.executor": "Run",
-    "Application.JogadorTest01.executor": "Run",
-    "Application.JogadorTest02.executor": "Run",
-    "Application.JogadorTest03.executor": "Run",
-    "Application.LeituraDoTecladoTest01.executor": "Run",
-    "Application.NumParesEDivisiceisTest01.executor": "Run",
-    "Application.PessoaTest01.executor": "Run",
-    "Application.ProdutoTest01.executor": "Run",
-    "Application.ProdutoTest02.executor": "Run",
-    "Application.ProdutoTest03.executor": "Run",
-    "Application.ProfessorTest01.executor": "Run",
-    "Application.RuntimeExceptionTest02.executor": "Run",
-    "Application.RuntimeExceptionTest03.executor": "Run",
-    "Application.RuntimeExceptionTest04.executor": "Run",
-    "Application.StackOverflowTest01.executor": "Run",
-    "Application.TabuadaTest01.executor": "Run",
-    "Application.br.com.moraessite.maratonajava.estudando.Kenum.test.ClienteTest01.executor": "Run",
-    "Application.br.com.moraessite.maratonajava.estudando.Npolimorfismo.test.ProdutoTest01.executor": "Run",
-    "Application.br.com.moraessite.maratonajava.estudando.test.PessoaTest01.executor": "Run",
-    "Application.br.com.moraessite.maratonajava.javacore.Eblocoseinicializacao.test.AnimeTest01.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "deletionFromPopupRequiresConfirmation": "false",
-    "git-widget-placeholder": "main",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "E:/Arquivos/Documentos/Dev/Estudo/Cursos/Maratona_Java/07-Conhecendo_a_IDE",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "project.propVCSSupport.DirectoryMappings",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.AnimeTest01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.AnimeTeste01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.AssociacaoTest.executor&quot;: &quot;Run&quot;,
+    &quot;Application.AssosiacaoTest01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.AtletaTest01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Aula05EstruturasCondicionais.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Aula05EstruturasCondicionaisPt02.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Aula05EstruturasCondicionaisPt03.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Aula05EstruturasCondicionaisPt04Ex.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Aula05EstruturasCondicionaisPt05.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Aula05EstruturasCondicionaisPt06.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Aula06EstruturasDeRepeticaoPt01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Aula06EstruturasDeRepeticaoPt02.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Aula06EstruturasDeRepeticaoPt03.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Aula06EstruturasDeRepeticaoPt04.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Aula06EstruturasDeRepeticaoPt05.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Aula07ArraysPt01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Aula07ArraysPt02.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Aula07ArraysPt03.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Aula08ArraysMultidimensionaisPt01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Aula08ArraysMultidimensionaisPt01Estudano.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Aula08ArraysMultidimensionaisPt02.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CalculadoraTest.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CalculadoraTest03.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CalculadoraTest04.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CalculadoraTest05.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CarroTest01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ClienteTest01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.DataLoaderTest01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.EscolaTest01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.EstudanteTest01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.EstudanteTest02.executor&quot;: &quot;Run&quot;,
+    &quot;Application.EstutanteTest02.executor&quot;: &quot;Run&quot;,
+    &quot;Application.FuncionarioTest01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.HerancaTest02.executor&quot;: &quot;Run&quot;,
+    &quot;Application.HernacaTest01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.JogadorTest01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.JogadorTest02.executor&quot;: &quot;Run&quot;,
+    &quot;Application.JogadorTest03.executor&quot;: &quot;Run&quot;,
+    &quot;Application.LeituraDoTecladoTest01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.NumParesEDivisiceisTest01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.PessoaTest01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ProdutoTest01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ProdutoTest02.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ProdutoTest03.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ProfessorTest01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.RuntimeExceptionTest02.executor&quot;: &quot;Run&quot;,
+    &quot;Application.RuntimeExceptionTest03.executor&quot;: &quot;Run&quot;,
+    &quot;Application.RuntimeExceptionTest04.executor&quot;: &quot;Run&quot;,
+    &quot;Application.StackOverflowTest01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.TabuadaTest01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.br.com.moraessite.maratonajava.estudando.Kenum.test.ClienteTest01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.br.com.moraessite.maratonajava.estudando.Npolimorfismo.test.ProdutoTest01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.br.com.moraessite.maratonajava.estudando.test.PessoaTest01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.br.com.moraessite.maratonajava.javacore.Eblocoseinicializacao.test.AnimeTest01.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;deletionFromPopupRequiresConfirmation&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;E:/Arquivos/Documentos/Dev/Estudo/Cursos/Maratona_Java/07-Conhecendo_a_IDE&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;project.propVCSSupport.DirectoryMappings&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyClassDialog.RECENTS_KEY">
       <recent name="br.com.moraessite.maratonajava.javacore.Oexception.exception.test" />
