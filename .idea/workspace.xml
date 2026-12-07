@@ -6,6 +6,7 @@
   <component name="ChangeListManager">
     <list default="true" id="f8d38a17-2b3a-43c1-a0e9-1dc01f76377c" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/maratona-java/src/br/com/moraessite/maratonajava/javacore/Oexception/exception/test/ExceptionTest02.java" beforeDir="false" afterPath="$PROJECT_DIR$/maratona-java/src/br/com/moraessite/maratonajava/javacore/Oexception/exception/test/ExceptionTest02.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -28,6 +29,65 @@
   <component name="KubernetesApiProvider">{
   &quot;isMigrated&quot;: true
 }</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000000291558495" />
+      <entry key="S2" value="1.027548295119551" />
+      <entry key="S5" value="1.5448075767888583" />
+      <entry key="S10" value="2.835450376768965" />
+      <entry key="S30" value="5.766201012689173" />
+      <entry key="S60" value="7.489999351080542" />
+      <entry key="M2" value="9.934027349297125" />
+      <entry key="M5" value="15.985785700791048" />
+      <entry key="M10" value="27.231050770315743" />
+      <entry key="M15" value="37.49784437543504" />
+      <entry key="M30" value="56.73886491460968" />
+      <entry key="H1" value="72.26336405255228" />
+      <entry key="H2" value="82.2118809061349" />
+      <entry key="H4" value="87.8551197561128" />
+      <entry key="D1" value="92.93908753652794" />
+      <entry key="W1" value="93.84751438729934" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="7.413374877671001E-26" />
+      <entry key="MS500" value="9.418965201519303E-6" />
+      <entry key="S2" value="0.0553988561996792" />
+      <entry key="S5" value="0.3143404893502677" />
+      <entry key="S10" value="0.5607249822502018" />
+      <entry key="S30" value="0.8716464798823312" />
+      <entry key="S60" value="1.245789970294907" />
+      <entry key="M2" value="2.0614007088986965" />
+      <entry key="M5" value="3.742747581230037" />
+      <entry key="M10" value="5.340648057066294" />
+      <entry key="M15" value="6.305561438983102" />
+      <entry key="M30" value="7.740321785565562" />
+      <entry key="H1" value="8.734954194312204" />
+      <entry key="H2" value="9.32843907725169" />
+      <entry key="H4" value="9.653708067229992" />
+      <entry key="D1" value="9.940755768289826" />
+      <entry key="W1" value="9.991498159015016" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="5.4527852132950115E-14" />
+      <entry key="MS500" value="0.0022251903623320213" />
+      <entry key="S2" value="0.2638650541007257" />
+      <entry key="S5" value="1.2823481701079658" />
+      <entry key="S10" value="2.997047709637104" />
+      <entry key="S30" value="6.450945601806974" />
+      <entry key="S60" value="8.62105096572363" />
+      <entry key="M2" value="11.912200051445549" />
+      <entry key="M5" value="19.67050303582619" />
+      <entry key="M10" value="32.52965313072409" />
+      <entry key="M15" value="43.76971575411935" />
+      <entry key="M30" value="64.45794148243428" />
+      <entry key="H1" value="80.9861263391365" />
+      <entry key="H2" value="91.53375000783181" />
+      <entry key="H4" value="97.50541220896457" />
+      <entry key="D1" value="102.87925476108632" />
+      <entry key="W1" value="103.83892798109268" />
+    </decayedShown>
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 3
 }</component>
@@ -88,6 +148,8 @@
     "Application.ProdutoTest03.executor": "Run",
     "Application.ProfessorTest01.executor": "Run",
     "Application.RuntimeExceptionTest02.executor": "Run",
+    "Application.RuntimeExceptionTest03.executor": "Run",
+    "Application.RuntimeExceptionTest04.executor": "Run",
     "Application.StackOverflowTest01.executor": "Run",
     "Application.TabuadaTest01.executor": "Run",
     "Application.br.com.moraessite.maratonajava.estudando.Kenum.test.ClienteTest01.executor": "Run",
@@ -101,6 +163,7 @@
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "deletionFromPopupRequiresConfirmation": "false",
     "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
     "last_opened_file_path": "E:/Arquivos/Documentos/Dev/Estudo/Cursos/Maratona_Java/07-Conhecendo_a_IDE",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
@@ -120,33 +183,7 @@
       <recent name="br.com.moraessite.maratonajava.javacore.Dconstrutores.dominio" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.RuntimeExceptionTest02">
-    <configuration name="ExceptionTest01" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="br.com.moraessite.maratonajava.javacore.Oexception.exception.test.ExceptionTest01" />
-      <module name="07-Conhecendo_a_IDE" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="br.com.moraessite.maratonajava.javacore.Oexception.runtime.test.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="ProdutoTest01" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="br.com.moraessite.maratonajava.javacore.Npolimorfismo.test.ProdutoTest01" />
-      <module name="07-Conhecendo_a_IDE" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="br.com.moraessite.maratonajava.javacore.Npolimorfismo.test.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
+  <component name="RunManager" selected="Application.RuntimeExceptionTest04">
     <configuration name="ProdutoTest03" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="br.com.moraessite.maratonajava.javacore.Npolimorfismo.test.ProdutoTest03" />
       <module name="07-Conhecendo_a_IDE" />
@@ -173,6 +210,32 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="RuntimeExceptionTest03" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="br.com.moraessite.maratonajava.javacore.Oexception.runtime.test.RuntimeExceptionTest03" />
+      <module name="07-Conhecendo_a_IDE" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="br.com.moraessite.maratonajava.javacore.Oexception.runtime.test.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="RuntimeExceptionTest04" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="br.com.moraessite.maratonajava.javacore.Oexception.runtime.test.RuntimeExceptionTest04" />
+      <module name="07-Conhecendo_a_IDE" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="br.com.moraessite.maratonajava.javacore.Oexception.runtime.test.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="StackOverflowTest01" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="br.com.moraessite.maratonajava.javacore.Oexception.test.StackOverflowTest01" />
       <module name="07-Conhecendo_a_IDE" />
@@ -188,10 +251,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.RuntimeExceptionTest04" />
+        <item itemvalue="Application.RuntimeExceptionTest03" />
         <item itemvalue="Application.RuntimeExceptionTest02" />
         <item itemvalue="Application.StackOverflowTest01" />
         <item itemvalue="Application.ProdutoTest03" />
-        <item itemvalue="Application.ProdutoTest01" />
       </list>
     </recent_temporary>
   </component>
@@ -199,7 +263,6 @@
     <attachedChunks>
       <set>
         <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.353" />
-        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-IU-263.7307.353" />
       </set>
     </attachedChunks>
   </component>
@@ -253,6 +316,17 @@
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
   </component>
   <component name="VcsManagerConfiguration">
     <ignored-roots>
