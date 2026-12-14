@@ -5,7 +5,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="f8d38a17-2b3a-43c1-a0e9-1dc01f76377c" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/maratona-java/src/br/com/moraessite/maratonajava/javacore/Oexception/runtime/test/RuntimeExceptionTest04.java" beforeDir="false" afterPath="$PROJECT_DIR$/maratona-java/src/br/com/moraessite/maratonajava/javacore/Oexception/runtime/test/RuntimeExceptionTest04.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/arquivo/teste.txt" beforeDir="false" afterPath="$PROJECT_DIR$/arquivo/teste.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/maratona-java/src/br/com/moraessite/maratonajava/javacore/Oexception/exception/test/ExceptionTest01.java" beforeDir="false" afterPath="$PROJECT_DIR$/maratona-java/src/br/com/moraessite/maratonajava/javacore/Oexception/exception/test/ExceptionTest01.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/07-Conhecendo_a_IDE/br/com/moraessite/maratonajava/javacore/Oexception/exception/test/ExceptionTest01.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/07-Conhecendo_a_IDE/br/com/moraessite/maratonajava/javacore/Oexception/exception/test/ExceptionTest01.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/07-Conhecendo_a_IDE/br/com/moraessite/maratonajava/javacore/Oexception/runtime/test/RuntimeExceptionTest04.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/07-Conhecendo_a_IDE/br/com/moraessite/maratonajava/javacore/Oexception/runtime/test/RuntimeExceptionTest04.class" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -30,61 +34,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0002891924806938" />
-      <entry key="S2" value="1.163790828641538" />
-      <entry key="S5" value="1.6996521879748605" />
-      <entry key="S10" value="2.173891088156139" />
-      <entry key="S30" value="2.96118055836083" />
-      <entry key="S60" value="5.437979734393969" />
-      <entry key="M2" value="14.829249326940719" />
-      <entry key="M5" value="37.90889023431907" />
-      <entry key="M10" value="59.975860854967756" />
-      <entry key="M15" value="75.03779275009643" />
-      <entry key="M30" value="101.08899350562952" />
-      <entry key="H1" value="121.7746377762874" />
-      <entry key="H2" value="135.09404256271958" />
-      <entry key="H4" value="142.69001151863944" />
-      <entry key="D1" value="149.56225907601342" />
-      <entry key="W1" value="150.79327341326228" />
+      <entry key="MS100" value="1.0207577177309259E-5" />
+      <entry key="MS500" value="0.10191260434743876" />
+      <entry key="S2" value="0.7627699228293706" />
+      <entry key="S5" value="1.4149024377317159" />
+      <entry key="S10" value="1.9426237863804232" />
+      <entry key="S30" value="3.3065427755666073" />
+      <entry key="S60" value="5.582272555937414" />
+      <entry key="M2" value="9.886368112242536" />
+      <entry key="M5" value="26.651667179653444" />
+      <entry key="M10" value="59.672016737293816" />
+      <entry key="M15" value="89.79913785789186" />
+      <entry key="M30" value="153.31856807526236" />
+      <entry key="H1" value="214.2095164663477" />
+      <entry key="H2" value="258.56333590569744" />
+      <entry key="H4" value="285.7180858594259" />
+      <entry key="D1" value="311.46919251925186" />
+      <entry key="W1" value="316.2016816678212" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="3.666354234511971E-23" />
-      <entry key="MS500" value="3.2572184388426496E-5" />
-      <entry key="S2" value="0.07554604293868769" />
-      <entry key="S5" value="0.3558646741998863" />
-      <entry key="S10" value="0.5969391156453983" />
-      <entry key="S30" value="0.9331764072971027" />
-      <entry key="S60" value="1.4789352910332045" />
-      <entry key="M2" value="2.804279155453531" />
-      <entry key="M5" value="5.8026960504471425" />
-      <entry key="M10" value="8.54501914806478" />
-      <entry key="M15" value="10.120763330383433" />
-      <entry key="M30" value="12.412463025883257" />
-      <entry key="H1" value="13.989743402465557" />
-      <entry key="H2" value="14.931570404464434" />
-      <entry key="H4" value="15.448617904579965" />
-      <entry key="D1" value="15.90559423422149" />
-      <entry key="W1" value="15.98645032478089" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000000000000007" />
+      <entry key="S2" value="1.0001549940013905" />
+      <entry key="S5" value="1.0299390683464424" />
+      <entry key="S10" value="1.1757989819732984" />
+      <entry key="S30" value="1.7237275984747393" />
+      <entry key="S60" value="2.3367691896469682" />
+      <entry key="M2" value="3.228061921955785" />
+      <entry key="M5" value="6.012429838663487" />
+      <entry key="M10" value="11.253018184661851" />
+      <entry key="M15" value="15.720919796949142" />
+      <entry key="M30" value="24.28297014810774" />
+      <entry key="H1" value="31.68273321484671" />
+      <entry key="H2" value="36.71579225229853" />
+      <entry key="H4" value="39.67970499444283" />
+      <entry key="D1" value="42.41973221529579" />
+      <entry key="W1" value="42.91641613353666" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.004425327676936712" />
-      <entry key="MS500" value="0.33833164039922026" />
-      <entry key="S2" value="0.9390772903168694" />
-      <entry key="S5" value="1.8126641696127899" />
-      <entry key="S10" value="2.5889131454468486" />
-      <entry key="S30" value="3.802537727482662" />
-      <entry key="S60" value="6.842354925434944" />
-      <entry key="M2" value="17.55806341507578" />
-      <entry key="M5" value="43.642970949126436" />
-      <entry key="M10" value="68.46695879664732" />
-      <entry key="M15" value="85.11444818879959" />
-      <entry key="M30" value="113.47310790376662" />
-      <entry key="H1" value="135.74794443417628" />
-      <entry key="H2" value="150.01670469280376" />
-      <entry key="H4" value="158.13398397290987" />
-      <entry key="D1" value="165.46705071547584" />
-      <entry key="W1" value="166.77960836270822" />
+      <entry key="MS100" value="0.001323287184439186" />
+      <entry key="MS500" value="0.3606006446655317" />
+      <entry key="S2" value="1.4256487648880578" />
+      <entry key="S5" value="2.2478922618430643" />
+      <entry key="S10" value="2.9746351885255247" />
+      <entry key="S30" value="4.938893890661237" />
+      <entry key="S60" value="7.850021116175847" />
+      <entry key="M2" value="13.059357166412317" />
+      <entry key="M5" value="32.60557403555803" />
+      <entry key="M10" value="70.86337733510005" />
+      <entry key="M15" value="105.4611105563617" />
+      <entry key="M30" value="177.5546025171196" />
+      <entry key="H1" value="245.86092922930334" />
+      <entry key="H2" value="295.2607177659523" />
+      <entry key="H4" value="325.3877620254099" />
+      <entry key="D1" value="353.887124937964" />
+      <entry key="W1" value="359.11783734443264" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -133,6 +137,7 @@
     &quot;Application.EstudanteTest01.executor&quot;: &quot;Run&quot;,
     &quot;Application.EstudanteTest02.executor&quot;: &quot;Run&quot;,
     &quot;Application.EstutanteTest02.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ExceptionTest01.executor&quot;: &quot;Run&quot;,
     &quot;Application.FuncionarioTest01.executor&quot;: &quot;Run&quot;,
     &quot;Application.HerancaTest02.executor&quot;: &quot;Run&quot;,
     &quot;Application.HernacaTest01.executor&quot;: &quot;Run&quot;,
@@ -151,6 +156,7 @@
     &quot;Application.RuntimeExceptionTest04.executor&quot;: &quot;Run&quot;,
     &quot;Application.StackOverflowTest01.executor&quot;: &quot;Run&quot;,
     &quot;Application.TabuadaTest01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.TryWithResourcesTest01.executor&quot;: &quot;Run&quot;,
     &quot;Application.br.com.moraessite.maratonajava.estudando.Kenum.test.ClienteTest01.executor&quot;: &quot;Run&quot;,
     &quot;Application.br.com.moraessite.maratonajava.estudando.Npolimorfismo.test.ProdutoTest01.executor&quot;: &quot;Run&quot;,
     &quot;Application.br.com.moraessite.maratonajava.estudando.test.PessoaTest01.executor&quot;: &quot;Run&quot;,
@@ -182,26 +188,13 @@
       <recent name="br.com.moraessite.maratonajava.javacore.Dconstrutores.dominio" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.RuntimeExceptionTest04">
-    <configuration name="ProdutoTest03" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="br.com.moraessite.maratonajava.javacore.Npolimorfismo.test.ProdutoTest03" />
+  <component name="RunManager" selected="Application.br.com.moraessite.maratonajava.estudando.Oexcecoes.exception.test.TryWithResourcesTest01">
+    <configuration name="ExceptionTest01" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="br.com.moraessite.maratonajava.estudando.Oexcecoes.exception.test.ExceptionTest01" />
       <module name="07-Conhecendo_a_IDE" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="br.com.moraessite.maratonajava.javacore.Npolimorfismo.test.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="RuntimeExceptionTest02" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="br.com.moraessite.maratonajava.javacore.Oexception.runtime.test.RuntimeExceptionTest02" />
-      <module name="07-Conhecendo_a_IDE" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="br.com.moraessite.maratonajava.javacore.Oexception.runtime.test.*" />
+          <option name="PATTERN" value="br.com.moraessite.maratonajava.estudando.Oexcecoes.exception.test.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -235,12 +228,25 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="StackOverflowTest01" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="br.com.moraessite.maratonajava.javacore.Oexception.test.StackOverflowTest01" />
+    <configuration name="TryWithResourcesTest01" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="br.com.moraessite.maratonajava.javacore.Oexception.exception.test.TryWithResourcesTest01" />
       <module name="07-Conhecendo_a_IDE" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="br.com.moraessite.maratonajava.javacore.Oexception.test.*" />
+          <option name="PATTERN" value="br.com.moraessite.maratonajava.javacore.Oexception.exception.test.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="br.com.moraessite.maratonajava.estudando.Oexcecoes.exception.test.TryWithResourcesTest01" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="br.com.moraessite.maratonajava.estudando.Oexcecoes.exception.test.TryWithResourcesTest01" />
+      <module name="07-Conhecendo_a_IDE" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="br.com.moraessite.maratonajava.estudando.Oexcecoes.exception.test.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -250,11 +256,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.br.com.moraessite.maratonajava.estudando.Oexcecoes.exception.test.TryWithResourcesTest01" />
+        <item itemvalue="Application.ExceptionTest01" />
+        <item itemvalue="Application.TryWithResourcesTest01" />
         <item itemvalue="Application.RuntimeExceptionTest04" />
         <item itemvalue="Application.RuntimeExceptionTest03" />
-        <item itemvalue="Application.RuntimeExceptionTest02" />
-        <item itemvalue="Application.StackOverflowTest01" />
-        <item itemvalue="Application.ProdutoTest03" />
       </list>
     </recent_temporary>
   </component>

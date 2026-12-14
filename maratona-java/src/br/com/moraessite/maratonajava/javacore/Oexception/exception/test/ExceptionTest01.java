@@ -7,7 +7,6 @@ public class ExceptionTest01 {
     public static void main(String[] args) {
         criarNovoArquivo();
     }
-
     public static void criarNovoArquivo(){
         File file = new File("arquivo\\teste.txt");
         try{
